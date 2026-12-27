@@ -1,0 +1,5 @@
+Java is a powerful programming language
+Streams allow us to work with files
+Object oriented programming in Java
+This is a simple test file for our laboratory work
+Java supports input and output streams
